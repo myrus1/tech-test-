@@ -50,7 +50,7 @@ Issues and pull requests are not accepted.
 
 This project is distributed under the MIT license.  
 
-***Español***
+# ----------------Español----------------
 
 # 🚀 Challenge Técnico
 
