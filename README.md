@@ -7,9 +7,9 @@ The main goal was to demonstrate skills in **Docker, container management, Bash 
 
 ## 📂 Repository Structure
 
-- `/docs` → Documentation and procedures used during the challenge.  
-- `/scripts` → Helper scripts for setup and execution (Bash).  
-- `/logs` → Folder for container log storage.  
+- [`📂/docs`](/docs/README.md)→ Documentation and procedures used during the challenge.  
+- [`📂/scripts`](/scripts/README.md) → Helper scripts for setup and execution (Bash).  
+- [`📂/logs`](/logs/README.md) → Folder for container log storage.  
 
 ---
 
@@ -26,7 +26,7 @@ The main goal was to demonstrate skills in **Docker, container management, Bash 
 - **⚛️ React** (frontend application)  
 - **🐬 MySQL** (relational database)  
 - **☕ Java Spring Boot** (additional backend microservice)  
-- **🐍 Python** (auxiliary service)  
+- **🐍 Python** (Flask API)  
 
 ---
 
@@ -82,7 +82,7 @@ El objetivo principal fue demostrar habilidades en el uso de **Docker, administr
 - **⚛️ React** (aplicación frontend)  
 - **🐬 MySQL** (base de datos relacional)  
 - **☕ Java Spring Boot** (microservicio backend adicional)  
-- **🐍 Python** (servicio auxiliar)  
+- **🐍 Python** (Flask API)  
 
 ---
 

@@ -9,7 +9,7 @@ Este directorio contiene la documentación técnica del challenge realizado.
 - [Resultados y Métricas](./resultados.md)
 
 ## 📂 Imágenes
-Las imágenes utilizadas en esta documentación se encuentran en la carpeta [`/docs/img`](./img).
+Las imágenes utilizadas en esta documentación se encuentran en la carpeta [`📂/docs/img`](./img).
 
 ## 📄 Informe PDF
 Además, se incluye un informe técnico en formato PDF para su descarga (opcional):  
