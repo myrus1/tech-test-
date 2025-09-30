@@ -78,7 +78,7 @@ Maven configurado para ejecutar Spring Boot.
 Acceso desde navegador o Postman: http://18.209.3.56:8022
 
 Screenshot del contenedor en ejecución:
-![Screenshot Spring](..\docs\img\spring_app_running.png)
+![Screenshot Spring](../docs/img/spring_app_running.png)
 
 
 ## 🟢 Backend Node.js
