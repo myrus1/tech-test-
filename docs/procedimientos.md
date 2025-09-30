@@ -55,7 +55,7 @@ Build estático generado con npm run build.
 Acceso desde navegador: http://18.209.3.56:8024
 
 Screenshot del contenedor en ejecución:
-![Screenshot React](..\docs\img\react_app_running.png)
+![Screenshot React](../docs/img/react_app_running.png)
 
 
 ## ☕ Backend Java Spring Boot
