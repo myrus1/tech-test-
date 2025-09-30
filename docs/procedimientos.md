@@ -6,6 +6,7 @@
   ```bash
   sudo yum update -y
   sudo yum install docker -y
+  ```
  
 ## 🐍 Backend Python (Flask)
 
@@ -54,48 +55,52 @@ Build estático generado con npm run build.
 Acceso desde navegador: http://18.209.3.56:8024
 
 Screenshot del contenedor en ejecución:
+![Screenshot React](..\docs\img\react_app_running.png)
 
 
-☕ Backend Java Spring Boot
-1. Dockerfile
+## ☕ Backend Java Spring Boot
+### 1. Dockerfile
 
-Archivo: Dockerfiles/spring.Dockerfile
+Archivo: [Dockerfiles/spring.Dockerfile](../Dockerfiles/spring.Dockerfile)
 
-2. Comandos
-# Build de la imagen
-docker build -t springboot-image -f Dockerfiles/spring.Dockerfile .
+### 2. Comandos
+```bash
+  #Build de la imagen
+  docker build -t springboot-image -f Dockerfiles/spring.Dockerfile .
 
-# Ejecución del contenedor
+  #Ejecución del contenedor
 docker run -d -p 8022:8080 --name springboot-container springboot-image
-
-3. Validación
+```
+### 3. Validación
 
 Maven configurado para ejecutar Spring Boot.
 
-Acceso desde navegador o Postman: http://<IP>:8022
+Acceso desde navegador o Postman: http://18.209.3.56:8022
 
 Screenshot del contenedor en ejecución:
+![Screenshot Spring](..\docs\img\spring_app_running.png)
 
 
-🟢 Backend Node.js
-1. Dockerfile
+## 🟢 Backend Node.js
+### 1. Dockerfile
+  Archivo: [Dockerfiles/node.Dockerfile](..Dockerfiles/node.Dockerfile)
 
-Archivo: Dockerfiles/node.Dockerfile
+### 2. Comandos
+```bash
+    #Construcción de la imagen
+    docker build -t node-image -f Dockerfiles/node.Dockerfile .
 
-2. Comandos
-# Construcción de la imagen
-docker build -t node-image -f Dockerfiles/node.Dockerfile .
-
-# Ejecución del contenedor
-docker run -d -p 8025:3000 --name node-container node-image
-
-3. Validación
+    #Ejecución del contenedor
+    docker run -d -p 8025:3000 --name node-container node-image
+```
+### 3. Validación
 
 Node.js configurado para escuchar en puerto 3000.
 
-Acceso desde navegador: http://<IP>:8025
+Acceso desde navegador: http://18.209.3.56:8025
 
 Screenshot del contenedor en ejecución:
+![Screenshot Node](..\docs\img\node_app_running.png)
 
 
 🌐 Web estática con Nginx

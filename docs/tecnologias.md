@@ -1,34 +1,19 @@
 # ⚙️ Tecnologías Utilizadas
 
-## 🖥️ Lenguajes
-- **Java (Spring Boot)** → backend, lógica de negocio.
-- **JavaScript (React)** → frontend.
-- **Python** → scripts de soporte y pruebas.
-- **Bash** → automatización de tareas en Linux.
+### 🔧 Herramientas
+- **🐳 Docker**  
+- **🐚 Bash scripting**   
+- **🐧 Linux**
 
-## 🗄️ Base de datos
-- **MySQL** → almacenamiento persistente.
+### 📦 Servicios / Repositorios desplegados
+- **🌐 Nginx** (para servir archivos estáticos)  
+- **🟢 Node.js** (aplicación backend)  
+- **⚛️ React** (aplicación frontend)  
+- **🐬 MySQL** (base de datos relacional)  
+- **☕ Java Spring Boot** (microservicio backend adicional)  
+- **🐍 Python** (Flask API)  
 
-## ☁️ Infraestructura
-- **AWS EC2 (Linux)** → servidor en la nube.
-- **Docker** → contenedorización de los servicios.
-
-## 🔧 Otros
-- **Nginx** → servidor web para archivos estáticos.
-# ⚙️ Tecnologías Utilizadas
-
-## 🖥️ Lenguajes
-- **Java (Spring Boot)** → backend, lógica de negocio.
-- **JavaScript (React)** → frontend.
-- **Python** → scripts de soporte y pruebas.
-- **Bash** → automatización de tareas en Linux.
-
-## 🗄️ Base de datos
-- **MySQL** → almacenamiento persistente.
 
 ## ☁️ Infraestructura
-- **AWS EC2 (Linux)** → servidor en la nube.
-- **Docker** → contenedorización de los servicios.
+- **☁ AWS EC2** → servidor en la nube.
 
-## 🔧 Otros
-- **Nginx** → servidor web para archivos estáticos.
