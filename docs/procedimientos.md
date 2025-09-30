@@ -83,7 +83,7 @@ Screenshot del contenedor en ejecución:
 
 ## 🟢 Backend Node.js
 ### 1. Dockerfile
-  Archivo: [Dockerfiles/node.Dockerfile](..Dockerfiles/node.Dockerfile)
+  Archivo: [Dockerfiles/node.Dockerfile](../Dockerfiles/node.Dockerfile)
   
 
 ### 2. Comandos
@@ -104,70 +104,61 @@ Screenshot del contenedor en ejecución:
 ![Screenshot Node](../docs/img/node_app_running.png)
 
 
-🌐 Web estática con Nginx
-1. Dockerfile
+## 🌐 Web estática con Nginx
+### 1. Dockerfile
 
-Archivo: Dockerfiles/nginx.Dockerfile
+ Archivo: [Dockerfiles/nginx.Dockerfile](../Dockerfiles/nginx.Dockerfile)
 
-2. Comandos
-# Build de la imagen
-docker build -t page-image -f Dockerfiles/nginx.Dockerfile .
+### 2. Comandos
+```bash  
+  #Build de la imagen
+  docker build -t page-image -f Dockerfiles/nginx.Dockerfile .
 
-# Ejecución del contenedor
-docker run -d -p 8026:80 --name web-container page-image
-
-3. Validación
+  #Ejecución del contenedor
+  docker run -d -p 8026:80 --name web-container page-image
+```
+### 3. Validación
 
 Archivos estáticos servidos desde /usr/share/nginx/html.
 
-Acceso desde navegador: http://<IP>:8026
+Acceso desde navegador: http://18.209.3.56:8026
 
 Screenshot del contenedor en ejecución:
+![Screenshot Nginx](../docs/img/nginx_app_running.png)
 
+## 🐬 Base de datos MySQL
+### 1. Dockerfile
 
-🐬 Base de datos MySQL
-1. Dockerfile
+ Archivo: [Dockerfiles/mysql.Dockerfile](../Dockerfiles/mysql.Dockerfile)
 
-Archivo: Dockerfiles/sql.Dockerfile
+### 2. Comandos
+```bash 
+  #Build imagen 
+  docker build -t sql-image .
 
-2. Comandos
-# Ejecución del contenedor
-docker run -d \
-  --name sql-container \
-  -e MYSQL_ALLOW_EMPTY_PASSWORD=yes \
-  -p 3306:3306 \
-  mysql:8
-
-3. Validación
+  #Ejecución del contenedor
+  docker run -d \
+    --name sql-container \
+    -e MYSQL_ALLOW_EMPTY_PASSWORD=yes \
+    -p 3306:3306 \
+    mysql:8
+```
+### 3. Validación
 
 Contenedor corriendo y accesible por puerto 3306.
 
 Screenshot del contenedor en ejecución:
+![Screenshot MySQL](../docs/img/mysql_app_running.png)
+
+## 🔹 Scripts auxiliares
+
+### 💾 Guardar Logs
+
+  [save-logs.sh](../scripts/save-logs.sh)
+
+## ⏱ Cambiar timezone de todos los contenedores a Buenos Aires
 
 
-🔹 Scripts auxiliares
-save-logs.sh
-#!/bin/bash
-BASE_DIR="./logs"
-mkdir -p "$BASE_DIR"
+  [timezone.sh](../scripts/timezone.sh)
 
-containers=$(docker ps -a --format "{{.Names}}")
 
-for name in $containers; do
-  log_dir="$BASE_DIR/$name"
-  mkdir -p "$log_dir"
-  log_file="$log_dir/container_$(date +%F).log"
-  echo ">> Guardando logs de $name en $log_file"
-  docker logs -f "$name" >"$log_file" 2>&1 &
-done
-
-timezone.sh
-#!/bin/bash
-# Cambiar timezone de todos los contenedores a Buenos Aires
-containers=(python-container react-container springboot-container node-container web-container sql-container)
-
-for name in "${containers[@]}"; do
-  echo ">> Reiniciando $name con TZ America/Argentina/Buenos_Aires"
-  docker rm -f "$name" >/dev/null 2>&1
-  docker run -d --name "$name" -e TZ=America/Argentina/Buenos_Aires "$name"
-done

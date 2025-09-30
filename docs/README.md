@@ -3,7 +3,6 @@
 Este directorio contiene la documentación técnica del challenge realizado.
 
 ## 📑 Contenido
-- [Arquitectura](./arquitectura.md)
 - [Tecnologías](./tecnologias.md)
 - [Procedimientos](./procedimientos.md)
 - [Resultados y Métricas](./resultados.md)
