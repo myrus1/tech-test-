@@ -84,6 +84,7 @@ Screenshot del contenedor en ejecución:
 ## 🟢 Backend Node.js
 ### 1. Dockerfile
   Archivo: [Dockerfiles/node.Dockerfile](..Dockerfiles/node.Dockerfile)
+  
 
 ### 2. Comandos
 ```bash
@@ -100,7 +101,7 @@ Node.js configurado para escuchar en puerto 3000.
 Acceso desde navegador: http://18.209.3.56:8025
 
 Screenshot del contenedor en ejecución:
-![Screenshot Node](..\docs\img\node_app_running.png)
+![Screenshot Node](../docs/img/node_app_running.png)
 
 
 🌐 Web estática con Nginx
