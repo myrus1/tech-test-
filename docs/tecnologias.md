@@ -1,11 +1,29 @@
-# ⚙️ Tecnologías Utilizadas
+# Technologies Used
 
-### 🔧 Herramientas
+###  Tools
 - **🐳 Docker**  
 - **🐚 Bash scripting**   
 - **🐧 Linux**
 
-### 📦 Servicios / Repositorios desplegados
+### Deployed Services / Repositories
+- **🌐 Nginx** (for serving static files)  
+- **🟢 Node.js** (backend application)  
+- **⚛️ React** (frontend application)  
+- **🐬 MySQL** (relational database)  
+- **☕ Java Spring Boot** (additional backend microservice)  
+- **🐍 Python** (Flask API)  
+
+## Infrastructure
+- **☁ AWS EC2** → cloud server.
+
+#  Tecnologías Utilizadas
+
+###  Herramientas
+- **🐳 Docker**  
+- **🐚 Bash scripting**   
+- **🐧 Linux**
+
+###  Servicios / Repositorios desplegados
 - **🌐 Nginx** (para servir archivos estáticos)  
 - **🟢 Node.js** (aplicación backend)  
 - **⚛️ React** (aplicación frontend)  
@@ -14,6 +32,6 @@
 - **🐍 Python** (Flask API)  
 
 
-## ☁️ Infraestructura
+##  Infraestructura
 - **☁ AWS EC2** → servidor en la nube.
 
