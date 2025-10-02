@@ -16,9 +16,9 @@ The main goal was to demonstrate skills in **Docker, container management, Bash 
 ##  Technologies Used
 
 ###  Core Tools
-- ** Docker**  
-- ** Bash scripting**  
-- ** AWS (Linux instance)**  
+- **Docker**  
+- **Bash scripting**  
+- **AWS (Linux instance)**  
 
 ###  Services / Deployed Repositories
 - **Nginx** (to serve static files)  
