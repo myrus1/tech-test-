@@ -55,7 +55,7 @@ tmpfs             191M     0  191M   0% /run/user/1000
 
 
 ##  Logs
-Ubicados en la carpeta [`/logs`](../logs/), organizados por contenedor.
+Ubicados en la carpeta [`/logs`](../logs), organizados por contenedor.
 
 ##  Conclusiones
 - [✔] Se lograron levantar todos los servicios en contenedores.
